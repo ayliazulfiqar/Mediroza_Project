@@ -1,4 +1,4 @@
-# Mediroza_Project# Mediroza General Hospital – Penetration Testing Project
+# Mediroza General Hospital – Penetration Testing Project
 
 ## Project Overview
 
@@ -35,14 +35,28 @@ This milestone focuses on website reconnaissance and authentication security.
 
 Activities:
 - Examine the website's robots.txt file.
+  
+  ![robots.txt](screenshots/01-robots-txt-recon.png)
+  
 - Identify publicly discoverable directories.
 - Locate the patient login page.
+
+  ![patient-login](screenshots/02-patient-login.png)
+
 - Assess username enumeration.
-- Test for SQL injection vulnerabilities in an authorized environment.
+  
+  ![Username enumeration vulnerability](screenshots/03-username-enumeration.png)
+  
+- Test for SQL injection vulnerabilities in an authorised environment.
+
+  ![SQL injection vulnerability](screenshots/04-sql-injection-error.png)
+  
 - Evaluate the security of patient report access.
 
+  ![security-access](screenshots/05-authentication-bypass.png)
+
 Key Findings:
-- Username enumeration vulnerability.
+- Username enumeration vulnerability.  
 - SQL injection vulnerability.
 - Insufficient protection of patient reports.
 
